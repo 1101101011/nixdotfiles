@@ -10,6 +10,7 @@
   home-manager = {
     useUserPackages = true;
     useGlobalPkgs = true;
+    backupFileExtension = "hm-bak";
     extraSpecialArgs = { inherit inputs username host; };
     users.${username} = {
       imports = [

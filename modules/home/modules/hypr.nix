@@ -11,5 +11,8 @@
     programs = {
       hyprlock.enable = true;
     };
+    services = {
+      hyprpolkitagent.enable = true;
+    };
   };
 }

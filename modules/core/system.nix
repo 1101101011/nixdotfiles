@@ -72,6 +72,7 @@
       stdenv.cc.cc
     ];
   };
+  security.polkit.enable = true;
   # system.copySystemConfiguration = true;
   system.stateVersion = "26.05";
 }
